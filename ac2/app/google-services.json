@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348263690137",
+    "project_id": "livraria-7c030",
+    "storage_bucket": "livraria-7c030.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348263690137:android:dcc233208371b5f7472d08",
+        "android_client_info": {
+          "package_name": "com.provadb.ac2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAw-DIpRaYeXTTUfMcqwmyyWt43MA2QoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

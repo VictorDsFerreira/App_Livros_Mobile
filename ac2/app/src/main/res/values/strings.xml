@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ac2</string>
+    <string name="login_titulo">Entrar</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_senha">Senha</string>
+    <string name="btn_cadastrar">Cadastrar</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="lista_livros_titulo">Meus livros</string>
+    <string name="hint_busca_titulo">Buscar por título…</string>
+    <string name="label_somente_favoritos">Somente favoritos</string>
+    <string name="btn_novo_livro">Novo livro</string>
+    <string name="cadastro_livro_titulo">Cadastro de livro</string>
+    <string name="label_titulo">Título</string>
+    <string name="label_autor">Autor</string>
+    <string name="label_ano_publicacao">Ano de publicação</string>
+    <string name="label_genero">Gênero</string>
+    <string name="label_status_leitura">Status de leitura</string>
+    <string name="label_favorito">Favorito</string>
+    <string name="btn_salvar_livro">Salvar</string>
+    <string name="spinner_todos_generos">Todos os gêneros</string>
+    <string name="msg_preencha_campos">Preencha todos os campos.</string>
+    <string name="msg_selecione_genero">Selecione um gênero.</string>
+    <string name="msg_selecione_status">Selecione um status de leitura.</string>
+    <string name="msg_ano_invalido">Informe um ano válido (1000–2100).</string>
+    <string name="label_autor_valor">Autor: %1$s</string>
+    <string name="label_genero_valor">Gênero: %1$s</string>
+    <string name="label_ano_valor">Ano: %1$d</string>
+    <string name="label_status_valor">Status: %1$s</string>
+    <string name="dialog_excluir_titulo">Excluir livro</string>
+    <string name="dialog_excluir_mensagem">Deseja excluir \"%1$s\"? Esta ação não pode ser desfeita.</string>
+    <string name="dialog_cancelar">Cancelar</string>
+    <string name="dialog_excluir">Excluir</string>
+    <string name="msg_livro_excluido">Livro excluído.</string>
+    <string name="msg_erro_excluir">Erro ao excluir: %1$s</string>
+    <string name="msg_livro_sem_id">Dados do livro incompletos. Atualize a lista ou cadastre novamente.</string>
+</resources>
